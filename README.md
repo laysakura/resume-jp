@@ -80,6 +80,9 @@
 
 ### メディア出演
 
+- [TBS『CROSS DIG with Bloomberg』1on1 Tech にて 連日の情報漏洩とサイバー攻撃のAI利用に関する分析を解説](https://www.youtube.com/watch?v=tHaG6RTyB2U) (2026/10)
+- [テレ東BIZ にて 連日の情報漏洩とサイバー攻撃のAI利用に関する分析を解説](https://www.youtube.com/watch?v=-oHU-3TL7LA) (2026/10)
+- [BSテレ東「NIKKEI NEWS NEXT」にて 米国AI企業6社合意・AIサイバーセキュリティ暴走リスクを解説](https://www.youtube.com/watch?v=2VvrneIZspA) (2026/10)
 - [TBS『CROSS DIG with Bloomberg』1on1 Tech にて Astra等のフロンティアモデルのサイバーセキュリティ能力・暴走報道の深堀りを解説](https://youtu.be/vtn-es-EEYY?si=feI-Vi7eBegT8Skb) (2026/08)
 - [TBS『CROSS DIG with Bloomberg』1on1 Tech にて Mythos 時代のサイバーセキュリティを解説](https://newsdig.tbs.co.jp/articles/withbloomberg/2662078) (2026/05)
 - [テレ東BIZ にて Mythos 時代のサイバーセキュリティを解説](https://txbiz.tv-tokyo.co.jp/original2/vod/post_340679) (2026/05)
