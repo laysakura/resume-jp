@@ -13,8 +13,11 @@
 
 ### カンファレンス登壇・講演
 
+- [Bet AI Day 2026 "AIが変えるセキュリティ攻撃と防御・我々は何を守りたいか"](https://layerx.connpass.com/event/399169/) ([講演資料](https://speakerdeck.com/agenticsec/bet-ai-day-2026-session02?slide=12), [講演動画](https://www.youtube.com/watch?v=pdacfNJhk2I)) (2026/09)
+- [AI Builder's Night #1 "新職種「AI Builder」とは何者か？ LayerX松本勇気 × AgenticSec中谷翔が語る、AI時代のプロダクトと職種の変化"](https://layerx.connpass.com/event/395291/) ([イベントレポート](https://note.layerx.co.jp/n/n85c21ede2e39?gs=00bd8c4c7cf74b1779dafd2d46d5b068)) (2026/07)
+- [PentestSecJP_ver2 "AIエージェントによるペネトレーションテスト完全自動化の研究開発"](https://pentestsecjp.connpass.com/event/354316/) (2025/08)
 - [Black Hat USA 2025 (Arsenal) "wish: An AI-Powered Natural Language Shell for Penetration Testing"](https://www.blackhat.com/us-25/arsenal/schedule/index.html#wish-an-ai-powered-natural-language-shell-for-penetration-testing-45171) (2025/08)
-- [HackFes.2025 "RapidPen: AIエージェントによる高度なペネトレーションテスト自動化の研究開発"](https://hackfes2025.hacker.or.jp/#session-nakatani) (2025/07)
+-[HackFes.2025 "RapidPen: AIエージェントによる高度なペネトレーションテスト自動化の研究開発"](https://hackfes2025.hacker.or.jp/#session-nakatani) (2025/07)
 - [セキュリティ・ミニキャンプ in 大阪 2025 "体得しよう！RSA暗号の原理と解読"](https://www.security-camp.or.jp/minicamp/osaka2025.html) ([講義資料](https://speakerdeck.com/laysakura/ti-de-siyou-rsaan-hao-noyuan-li-tojie-du))  (2025/03)
 - [セキュリティ・キャンプフォーラム 2025 "AIエージェントによるペネトレーションテスト初期侵入全自動化の研究"](https://www.security-camp.or.jp/event/forum2025.html) (2025/03)
 - [Beam Summit 2023 "Developing (Experimental) Rust SDKs And A Beam Engine For IoT Devices"](https://beamsummit.org/sessions/2023/developing-experimental-rust-sdks-beam-engine-iot/) ([講演動画](https://www.youtube.com/watch?v=RRhMp6jZm2g)) (2023)
@@ -55,6 +58,18 @@
     - 秘密計算での分散処理
 - [特許7841440](https://www.j-platpat.inpit.go.jp/c1801/PU/JP-7841440/15/ja)
     - 複数組織をまたぐデータ流通のため、プラットフォームがエンドユーザーの個人情報を得ず、かつ参加組織同士でのエンドユーザーのトラッキングを防止しつつ、データ流通のチケッティングを行う
+- [特許7938580](https://www.j-platpat.inpit.go.jp/c1801/PU/JP-7938580/15/ja)
+    - 時間的局所性に着目した低容量クラスタのためのデータ分散配置
+- [特許7938519](https://www.j-platpat.inpit.go.jp/c1801/PU/JP-7938519/15/ja)
+    - ブロックチェーンと暗号技術を用いてデータ交換とその完了記録をatomicに実施
+- [特許7910487](https://www.j-platpat.inpit.go.jp/c1801/PU/JP-7910487/15/ja)
+    - 複数サービスをまたぐデータ流通のため、エンドユーザーのID連携の手間を削減
+- [特開2026-191447](https://www.j-platpat.inpit.go.jp/c1801/PU/JP-2026-191447/11/ja)
+    - 生成AIを用い、予算制約内で実現可能なデータ活用型サンプルサービスを自動作成するサービス支援装置
+- [特開2026-191439](https://www.j-platpat.inpit.go.jp/c1801/PU/JP-2026-191439/11/ja)
+    - 生成AIで作成したサンプルサービスの仮想実施におけるデータ取得回数から、サービスの実現性を提示するサービス支援装置
+- [特開2026-184419](https://www.j-platpat.inpit.go.jp/c1801/PU/JP-2026-184419/11/ja)
+    - LLMを用いたペネトレーションテストの自動化・精度向上・高速化手法
 - [特開2026-119433](https://www.j-platpat.inpit.go.jp/c1801/PU/JP-2026-119433/11/ja)
     - 差分プライバシーを保証する汎用プログラミング言語
 - [特開2026-119432](https://www.j-platpat.inpit.go.jp/c1801/PU/JP-2026-119432/11/ja)
@@ -63,16 +78,6 @@
     - 複数組織をまたぐデータ流通のため、参加組織同士のユーザートラッキングを防ぐ技術
 - [特開2025-115332](https://www.j-platpat.inpit.go.jp/c1801/PU/JP-2025-115332/11/ja)
     - エスクロー方式によるオンラインデータ流通
-- [特開2025-089067](https://www.j-platpat.inpit.go.jp/c1801/PU/JP-2025-089067/11/ja)
-    - 時間的局所性に着目した低容量クラスタのためのデータ分散配置
-- [特開2024-163723](https://www.j-platpat.inpit.go.jp/c1801/PU/JP-2024-163723/11/ja)
-    - ブロックチェーンと暗号技術を用いてデータ交換とその完了記録をatomicに実施
-- [特開2024-127056](https://www.j-platpat.inpit.go.jp/c1801/PU/JP-2024-127056/11/ja)
-    - 複数サービスをまたぐデータ流通のため、エンドユーザーのID連携の手間を削減
-- [特開2023-123074](https://www.j-platpat.inpit.go.jp/c1800/PU/JP-2023-123074/BFD656E32EDA71C923CDEEE9F4752E05CD598DCF81B6753D0CE409068E61FEF9/11/ja)
-    - メモリ消費量低減を優先目的としたストリーム処理のタスクスケジューリング
-- 特願2025-080819
-    - LLMを用いたペネトレーションテストの自動化・精度向上・高速化手法
 
 ### 書籍
 
@@ -80,10 +85,28 @@
 
 ### メディア出演
 
+- [チームみらい公式YouTube「第2回 AI時代のサイバーセキュリティを考える勉強会」にて 能動的サイバー防御の運用と必要な政策を議論](https://www.youtube.com/live/PkK5_ULFc4c) (2026/11)
+- [チームみらい公式YouTubeにて 安野貴博氏と企業・自治体に必要な対策と政治の役割を議論（後編）](https://www.youtube.com/watch?v=b94shVWtZlA) (2026/11)
+- [チームみらい公式YouTubeにて 安野貴博氏とAI時代のサイバー攻撃と防御、サイバーパンデミックへの備えを議論（前編）](https://www.youtube.com/watch?v=KlhaQsbxUZI) (2026/11)
+- [日経デジタルガバナンスにて サイバー対策の原則「CIA」と被害を前提とした復旧シナリオを解説](https://www.nikkei.com/prime/digital-governance/article/DGXZQOUC273170X21C26A0000000) (2026/10)
+- [LayerX公式YouTube「セキュリティ攻撃者はAIでどこまで進化した？防御側が今すぐやるべきこと」にて 五十川侑汰氏とAIを使った攻撃の現在地と防御側の備えを解説](https://www.youtube.com/watch?v=bDB_ji_Gb0c) (2026/10)
+- [BS-TBS『報道1930』にて AIを悪用したサイバー攻撃と防御を議論](https://www.youtube.com/watch?v=QDrnaNA3XqU) (2026/10)
 - [TBS『CROSS DIG with Bloomberg』1on1 Tech にて 連日の情報漏洩とサイバー攻撃のAI利用に関する分析を解説](https://www.youtube.com/watch?v=tHaG6RTyB2U) (2026/10)
 - [テレ東BIZ にて 連日の情報漏洩とサイバー攻撃のAI利用に関する分析を解説](https://www.youtube.com/watch?v=-oHU-3TL7LA) (2026/10)
 - [BSテレ東「NIKKEI NEWS NEXT」にて 米国AI企業6社合意・AIサイバーセキュリティ暴走リスクを解説](https://www.youtube.com/watch?v=2VvrneIZspA) (2026/10)
+- [チームみらい公式YouTube「第2回 AI時代のサイバーセキュリティを考える勉強会」にて 能動的サイバー防御の運用と必要な政策を議論](https://www.youtube.com/live/PkK5_ULFc4c) (2026/11)
+- [チームみらい公式YouTubeにて 安野貴博氏と企業・自治体に必要な対策と政治の役割を議論（後編）](https://www.youtube.com/watch?v=b94shVWtZlA) (2026/11)
+- [チームみらい公式YouTubeにて 安野貴博氏とAI時代のサイバー攻撃と防御、サイバーパンデミックへの備えを議論（前編）](https://www.youtube.com/watch?v=KlhaQsbxUZI) (2026/11)
+- [日経デジタルガバナンスにて サイバー対策の原則「CIA」と被害を前提とした復旧シナリオを解説](https://www.nikkei.com/prime/digital-governance/article/DGXZQOUC273170X21C26A0000000) (2026/10)
+- [LayerX公式YouTube「セキュリティ攻撃者はAIでどこまで進化した？防御側が今すぐやるべきこと」にて 五十川侑汰氏とAIを使った攻撃の現在地と防御側の備えを解説](https://www.youtube.com/watch?v=bDB_ji_Gb0c) (2026/10)
+- [BS-TBS『報道1930』にて AIを悪用したサイバー攻撃と防御を議論](https://www.youtube.com/watch?v=QDrnaNA3XqU) (2026/10)
 - [TBS『CROSS DIG with Bloomberg』1on1 Tech にて Astra等のフロンティアモデルのサイバーセキュリティ能力・暴走報道の深堀りを解説](https://youtu.be/vtn-es-EEYY?si=feI-Vi7eBegT8Skb) (2026/08)
+- [チームみらい公式YouTube「第2回 AI時代のサイバーセキュリティを考える勉強会」にて 能動的サイバー防御の運用と必要な政策を議論](https://www.youtube.com/live/PkK5_ULFc4c) (2026/11)
+- [チームみらい公式YouTubeにて 安野貴博氏と企業・自治体に必要な対策と政治の役割を議論（後編）](https://www.youtube.com/watch?v=b94shVWtZlA) (2026/11)
+- [チームみらい公式YouTubeにて 安野貴博氏とAI時代のサイバー攻撃と防御、サイバーパンデミックへの備えを議論（前編）](https://www.youtube.com/watch?v=KlhaQsbxUZI) (2026/11)
+- [日経デジタルガバナンスにて サイバー対策の原則「CIA」と被害を前提とした復旧シナリオを解説](https://www.nikkei.com/prime/digital-governance/article/DGXZQOUC273170X21C26A0000000) (2026/10)
+- [LayerX公式YouTube「セキュリティ攻撃者はAIでどこまで進化した？防御側が今すぐやるべきこと」にて 五十川侑汰氏とAIを使った攻撃の現在地と防御側の備えを解説](https://www.youtube.com/watch?v=bDB_ji_Gb0c) (2026/10)
+- [BS-TBS『報道1930』にて AIを悪用したサイバー攻撃と防御を議論](https://www.youtube.com/watch?v=QDrnaNA3XqU) (2026/10)
 - [TBS『CROSS DIG with Bloomberg』1on1 Tech にて Mythos 時代のサイバーセキュリティを解説](https://newsdig.tbs.co.jp/articles/withbloomberg/2662078) (2026/05)
 - [テレ東BIZ にて Mythos 時代のサイバーセキュリティを解説](https://txbiz.tv-tokyo.co.jp/original2/vod/post_340679) (2026/05)
 
